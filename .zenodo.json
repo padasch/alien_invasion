@@ -1,0 +1,101 @@
+{
+  "title": "Data and R code for “Species invasion intensifies water stress in two native European tree species”",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-open",
+  "description": "<p>This archive contains cleaned measurements and R code from a mesocosm experiment on European beech (Fagus sylvatica) and holm oak (Quercus ilex). The analyses examine how Robinia addition, precipitation exclusion, stand mixing and soil origin affected soil water availability and sapling responses.</p><p>Run run_all.R in R 4.5.2 to reproduce the 19 data figures and Table S1 from the 12 cleaned measurement tables. The README describes the analysis and the renv lockfile specifies the package versions.</p><p>The analysis code is licensed under MIT. The original study measurements, associated metadata and precipitation observations from MeteoSwiss (Waldegg station) are licensed under CC BY 4.0. We thank WSL’s Long-term Forest Ecosystem Research (LWF) programme for providing precipitation measurements from Uitikon Freiland for 13–15 July 2025.</p>",
+  "creators": [
+    {
+      "name": "Luo, Yunpeng",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Schneider, Pascal",
+      "affiliations": [
+        {
+          "name": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+        },
+        {
+          "name": "Forest Ecology, Institute of Terrestrial Ecosystems, Department of Environmental Systems Science, ETH Zürich, Zürich 8092, Switzerland"
+        }
+      ]
+    },
+    {
+      "name": "Wu, Zhaofei",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Quartini, Nicole",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Anthony, Mark",
+      "affiliations": [
+        {
+          "name": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+        },
+        {
+          "name": "Center for Microbiology and Environmental Systems Science, University of Vienna, Vienna, Austria"
+        }
+      ]
+    },
+    {
+      "name": "Bose, Arun K.",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Chen, Liangzhi",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Freund, Elham",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Grossi, Francesco",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Hunziker, Stefan",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Lehmann, Marco M.",
+      "affiliations": [
+        {
+          "name": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+        },
+        {
+          "name": "Hydrology and Climate (H2K), Department of Geography, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland"
+        }
+      ]
+    },
+    {
+      "name": "Saurer, Matthias",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Gessler, Arthur",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Krumm, Frank",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Vitasse, Yann",
+      "affiliation": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+    },
+    {
+      "name": "Vitali, Valentina",
+      "affiliations": [
+        {
+          "name": "Swiss Federal Institute for Forest, Snow and Landscape Research WSL, Birmensdorf 8903, Switzerland"
+        },
+        {
+          "name": "Forest Ecology, Institute of Terrestrial Ecosystems, Department of Environmental Systems Science, ETH Zürich, Zürich 8092, Switzerland"
+        }
+      ]
+    }
+  ]
+}
