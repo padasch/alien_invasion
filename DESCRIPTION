@@ -1,0 +1,20 @@
+Package: alinv
+Type: Project
+Version: 0.1.0
+Title: R dependencies for the ALINV manuscript
+Description: Analysis, plotting and RStudio dependencies for the manuscript workflow.
+Depends: R (== 4.5.2)
+Imports:
+    dplyr,
+    ggplot2,
+    gtable,
+    lme4,
+    nlme,
+    patchwork,
+    pbkrtest,
+    ragg,
+    readr,
+    renv,
+    scales,
+    tibble,
+    tidyr
